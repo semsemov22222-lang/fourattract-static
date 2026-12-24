@@ -1,0 +1,1 @@
+import{_ as e,n as t,o as n}from"./styles-DUmOCFg0.js";var r=e(),i=n();(0,r.createRoot)(document.getElementById(`root`)).render((0,i.jsx)(`main`,{className:`page assessment-reset`,"data-assessment-state":`rebuilding`,children:(0,i.jsx)(t,{})}));
